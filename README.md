@@ -30,13 +30,13 @@
   <img src="https://skillicons.dev/icons?i=java,spring,mysql,ts,react,js,html,css,docker,git,github,linux,kali,vscode,idea&perline=15" alt="Tech stack"/>
 </p>
 
-| | |
-|---|---|
-| **Backend** | Java · Spring Boot · REST APIs |
-| **Frontend** | React · TypeScript · JavaScript · HTML · CSS · Axios · Recharts |
-| **Database** | MySQL · SQL |
-| **Security** | Kali Linux · Nmap · Burp Suite · Wireshark · Metasploit |
-| **Tools** | Git · GitHub · Docker · VS Code · IntelliJ IDEA · Vercel · Netlify |
+<table>
+  <tr><td><b>Backend</b></td><td>Java · Spring Boot · REST APIs</td></tr>
+  <tr><td><b>Frontend</b></td><td>React · TypeScript · JavaScript · HTML · CSS · Axios · Recharts</td></tr>
+  <tr><td><b>Database</b></td><td>MySQL · SQL</td></tr>
+  <tr><td><b>Security</b></td><td>Kali Linux · Nmap · Burp Suite · Wireshark · Metasploit</td></tr>
+  <tr><td><b>Tools</b></td><td>Git · GitHub · Docker · VS Code · IntelliJ IDEA · Vercel · Netlify</td></tr>
+</table>
 
 ## 🚀 Featured Projects
 
