@@ -62,8 +62,8 @@ Full Stack Projects    ████░░░░░░   40%  ← building now
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmed07x-1&show_icons=true&theme=transparent&hide_border=true&title_color=c4654f&icon_color=c4654f&text_color=c9d1d9&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmed07x-1&layout=compact&theme=transparent&hide_border=true&title_color=c4654f&text_color=c9d1d9" alt="Top languages"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmed07x-1&theme=github_dark" alt="GitHub stats"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ahmed07x-1&theme=github_dark" alt="Top languages"/>
 </p>
 
 <p align="center">
