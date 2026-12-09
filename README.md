@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c4654f,100:8a3b2c&height=200&section=header&text=Mohd%20Younus%20Ahmed&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Java%20Full%20Stack%20Developer%20%E2%80%A2%20CEH%20v13%20Certified&descAlignY=58&descSize=17" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C4654F&center=true&vCenter=true&width=600&lines=Computer+Science+Student+%F0%9F%92%BB;Java+%2B+Spring+Boot+Backend+Developer+%E2%98%95;React+%2B+TypeScript+Frontend+%E2%9A%9B%EF%B8%8F;Certified+Ethical+Hacker+(CEH+v13)+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C4654F&center=true&vCenter=true&width=600&lines=Computer+Science+Graduate+%F0%9F%8E%93;Java+%2B+Spring+Boot+Backend+Developer+%E2%98%95;React+%2B+TypeScript+Frontend+%E2%9A%9B%EF%B8%8F;Certified+Ethical+Hacker+(CEH+v13)+%F0%9F%9B%A1%EF%B8%8F" alt="Typing SVG"/>
 
 <p>
   <a href="https://mohd-younus-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-c4654f?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
