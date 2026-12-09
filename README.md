@@ -22,7 +22,7 @@
 - 🛡️ **Certified Ethical Hacker (CEH v13)**, so I build applications with security in mind
 - 🔭 Currently building **[MediReach](https://github.com/ahmed07x-1/medireach)**, a medicine donation platform
 - 🎯 Goal: become a full stack developer who ships complete, secure apps, from backend logic to frontend UI
-- 💼 Open to **internships and junior developer roles**
+- 💼 Open to **full-time developer roles**
 
 ## 🛠️ Tech Stack
 
