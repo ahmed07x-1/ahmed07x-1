@@ -17,8 +17,8 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 **Computer Science student** from Hyderabad, Telangana 🇮🇳
-- 🌱 Learning **Full Stack Development at NIIT**: Java, Spring Boot, React and MySQL
+- 🎓 **Computer Science graduate** from Hyderabad, Telangana 🇮🇳
+- 🌱 Learning **Full Stack Development at NIIT**: Java, Spring Boot, React, mongodb and MySQL
 - 🛡️ **Certified Ethical Hacker (CEH v13)**, so I build applications with security in mind
 - 🔭 Currently building **[MediReach](https://github.com/ahmed07x-1/medireach)**, a medicine donation platform
 - 🎯 Goal: become a full stack developer who ships complete, secure apps, from backend logic to frontend UI
