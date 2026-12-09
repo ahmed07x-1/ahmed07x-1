@@ -18,7 +18,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 **Computer Science graduate** from Hyderabad, Telangana 🇮🇳
-- 🌱 Learning **Full Stack Development at NIIT**: Java, Spring Boot, React, mongodb and MySQL
+- 🌱 Learning **Full Stack Development at NIIT**: Java, Spring Boot, React, MongoDB and MySQL
 - 🛡️ **Certified Ethical Hacker (CEH v13)**, so I build applications with security in mind
 - 🔭 Currently building **[MediReach](https://github.com/ahmed07x-1/medireach)**, a medicine donation platform
 - 🎯 Goal: become a full stack developer who ships complete, secure apps, from backend logic to frontend UI
@@ -27,13 +27,13 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,ts,react,js,html,css,docker,git,github,linux,kali,vscode,idea&perline=15" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb,ts,react,js,html,css,docker,git,github,linux,kali,vscode,idea&perline=16" alt="Tech stack"/>
 </p>
 
 <table>
   <tr><td><b>Backend</b></td><td>Java · Spring Boot · REST APIs</td></tr>
   <tr><td><b>Frontend</b></td><td>React · TypeScript · JavaScript · HTML · CSS · Axios · Recharts</td></tr>
-  <tr><td><b>Database</b></td><td>MySQL · SQL</td></tr>
+  <tr><td><b>Database</b></td><td>MySQL · MongoDB · SQL</td></tr>
   <tr><td><b>Security</b></td><td>Kali Linux · Nmap · Burp Suite · Wireshark · Metasploit</td></tr>
   <tr><td><b>Tools</b></td><td>Git · GitHub · Docker · VS Code · IntelliJ IDEA · Vercel · Netlify</td></tr>
 </table>
